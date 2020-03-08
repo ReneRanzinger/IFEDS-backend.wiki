@@ -5,8 +5,8 @@
 ## Methods
 
 
-1. findInformation
+1. findInformation:
 Returns information of the provider like email, name, user_name etc
 
-2. getProviderDataSets
+2. getProviderDataSets:
 Implements service to return the public and private dataset owned by provider. 
