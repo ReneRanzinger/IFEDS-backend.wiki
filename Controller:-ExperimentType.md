@@ -8,5 +8,5 @@ The Dataset controller contains all the methods related to the dataset. Dataset 
 
 ## Methods
 
-1. getListOfExperimentType
+1. getListOfExperimentType <br /> 
 returns list of experiment types
