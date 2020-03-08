@@ -1,6 +1,6 @@
 # Introduction
 
-**Class name** : DatasetController
+**Class name** : SampleTypeController
 
 **Package name** : edu.uga.ccrc.controller
 
