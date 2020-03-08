@@ -1,6 +1,6 @@
 # Introduction
 
-The Dataset controller contains all the methods related to the dataset. Dataset is
+The Dataset controller contains all the methods related to the dataset.
 
 **Class name** : DatasetController
 
